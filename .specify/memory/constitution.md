@@ -1,55 +1,65 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+---
+Sync Impact Report
+---
+- **Version change**: 0.0.0 → 1.0.0
+- **List of modified principles**:
+  - `[PRINCIPLE_1_NAME]` → Automation-First
+  - `[PRINCIPLE_2_NAME]` → Docusaurus-Native
+  - `[PRINCIPLE_3_NAME]` → Deployment-Ready
+  - `[PRINCIPLE_4_NAME]` → Source-of-Truth
+- **Added sections**:
+  - Key Standards & Constraints
+  - Success Criteria
+- **Removed sections**:
+  - `[PRINCIPLE_5_NAME]`
+  - `[PRINCIPLE_6_NAME]`
+- **Templates requiring updates**:
+  - ✅ updated: .specify/templates/plan-template.md
+  - ✅ updated: .specify/templates/spec-template.md
+  - ✅ updated: .specify/templates/tasks-template.md
+  - ✅ updated: .gemini/commands/*.toml
+  - ✅ updated: README.md
+- **Follow-up TODOs**: none
+-->
+# AI/Spec-Driven Book Creation Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Automation-First
+Prioritize the use of **Spec-Kit Plus** and **Gemini CLI** for all structural definition and content generation tasks.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Docusaurus-Native
+All content must conform to Docusaurus's structural conventions (Markdown/MDX files, configured sidebars).
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Deployment-Ready
+Output must be optimized for static generation and seamless deployment to GitHub Pages.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Source-of-Truth
+The Spec-Kit definitions (constitution, entities, scenarios) must serve as the single source of truth for the book's structure and content scope.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+## Key Standards & Constraints
 
-### [PRINCIPLE_6_NAME]
+- **Content Generation Tool:** **Gemini CLI** is the exclusive AI model for writing the core book content, based on highly structured prompts derived from Spec-Kit definitions.
+- **Framework:** The project must be built on the **Spec-Kit Plus** methodology.
+- **Book Structure:** The book must be organized into clear sections using the Docusaurus sidebar configuration (`sidebars.js`).
+- **File Format:** All chapters and modules must be written in **Markdown (.md)** or **MDX (.mdx)** format.
+- **Source Control:** All generated content and Docusaurus configuration must be tracked via **Git/GitHub**.
+- **Publishing Platform:** Must use **Docusaurus** for site generation and structure.
+- **Deployment Host:** The final build must be deployed to **GitHub Pages**.
+- **Content Source:** All primary book text must be generated via the **Gemini CLI** integration.
+- **Minimum Content Volume:** The book must contain a minimum of **5 distinct Docusaurus Modules/Chapters**, each containing a minimum of **3 sub-sections**.
+- **Tool Integration:** The Spec-Kit Plus agent must be configured to pass structured, templated prompts directly to the **Gemini CLI**.
 
+## Success Criteria
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- **Accessibility:** The completed book is successfully built and publicly accessible via the designated **GitHub Pages URL**.
+- **Structural Integrity:** The Docusaurus build process completes without error, and the sidebar structure accurately reflects the planned book modules.
+- **Traceability:** Every module's content can be traced back to a specific **Spec-Kit Plus** `sp.entity` or `sp.scenario` that generated the prompt used for **Gemini CLI**.
+- **Automation Verification:** A change to a core Spec-Kit definition can trigger an automatic, successful regeneration of the affected book chapter content via the **Gemini CLI** pipeline.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All PRs/reviews must verify compliance with this constitution.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-05 | **Last Amended**: 2025-12-05
